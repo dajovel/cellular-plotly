@@ -1,0 +1,99 @@
+{
+  "stac_version": "1.0.0",
+  "id": "ch.bakom.standorte-mobilfunkanlagen",
+  "title": "Locations of mobile phone base stations",
+  "description": "Visualisation of the locations of mobile phone stations.",
+  "summaries": {
+    "proj:epsg": [
+      2056
+    ]
+  },
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          5.96,
+          45.82,
+          10.49,
+          47.81
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-09-22T00:00:00Z",
+          "2026-09-22T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "providers": [
+    {
+      "name": "Federal Office of Communications - OFCOM",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://www.bakom.admin.ch/bakom/en/homepage.html"
+    }
+  ],
+  "license": "proprietary",
+  "created": "2024-02-23T07:02:17.193323Z",
+  "updated": "2026-09-23T21:23:11.282488Z",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "rel": "root",
+      "href": "https://data.geo.admin.ch/api/stac/v1/"
+    },
+    {
+      "rel": "parent",
+      "href": "https://data.geo.admin.ch/api/stac/v1/"
+    },
+    {
+      "rel": "items",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/items"
+    },
+    {
+      "rel": "assets",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/assets"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/sortables",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/sortables",
+      "type": "application/schema+json",
+      "title": "Sortable fields for the sortby parameter"
+    },
+    {
+      "rel": "alternate",
+      "title": "STAC Browser",
+      "type": "text/html",
+      "href": "https://data.geo.admin.ch/browser/index.html#/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "href": "https://opendata.swiss/en/terms-of-use/#terms_by",
+      "rel": "license",
+      "title": "Terms of use"
+    },
+    {
+      "href": "https://www.geocat.ch/geonetwork/srv/eng/catalog.search#/metadata/6a972f46-ae47-4db9-b5a7-dcfd3598bd95",
+      "rel": "describedby",
+      "title": "Metadata"
+    },
+    {
+      "href": "https://www.bakom.admin.ch/bakom/en/homepage/frequencies-and-antennas/location-of-radio-transmitters.html",
+      "rel": "about",
+      "title": "Further information"
+    }
+  ],
+  "crs": [
+    "http://www.opengis.net/def/crs/OGC/1.3/CRS84"
+  ],
+  "itemType": "Feature",
+  "assets": {},
+  "type": "Collection"
+}

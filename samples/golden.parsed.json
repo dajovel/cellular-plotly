@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "source": "samples/golden.ofono.log",
+  "by_command": {
+    "XCMIEXTI": [
+      {
+        "sequence": 0,
+        "timestamp": "2022-09-15_00:39:40.818101-0701",
+        "timestamp_iso": "2022-09-15T00:39:40.818101-07:01",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+XCMIEXTI: LTE SCELL 47,22,31,2850,349",
+        "raw_line": "2022-09-15_00:39:40.818101-0701 ofono[2]: at-trce: < \n+XCMIEXTI: LTE SCELL 47,22,31,2850,349\n",
+        "fields": {
+          "rat": "LTE",
+          "cell_type": "SCELL"
+        },
+        "tokens": [
+          "47",
+          "22",
+          "31",
+          "2850",
+          "349"
+        ],
+        "unmapped_values": [
+          {
+            "index": 0,
+            "value": "47"
+          },
+          {
+            "index": 1,
+            "value": "22"
+          },
+          {
+            "index": 2,
+            "value": "31"
+          },
+          {
+            "index": 3,
+            "value": "2850"
+          },
+          {
+            "index": 4,
+            "value": "349"
+          }
+        ],
+        "warnings": [
+          "undocumented_xcmiexti_values"
+        ],
+        "kind": "response"
+      },
+      {
+        "sequence": 1,
+        "timestamp": "2022-09-15_00:39:41.818101-0702",
+        "timestamp_iso": "2022-09-15T00:39:41.818101-07:02",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+XCMIEXTI: LTE SCELL 48,23,31,2850,349",
+        "raw_line": "2022-09-15_00:39:41.818101-0702 ofono[2]: at-trce: < \n+XCMIEXTI: LTE SCELL 48,23,31,2850,349\n",
+        "fields": {
+          "rat": "LTE",
+          "cell_type": "SCELL"
+        },
+        "tokens": [
+          "48",
+          "23",
+          "31",
+          "2850",
+          "349"
+        ],
+        "unmapped_values": [
+          {
+            "index": 0,
+            "value": "48"
+          },
+          {
+            "index": 1,
+            "value": "23"
+          },
+          {
+            "index": 2,
+            "value": "31"
+          },
+          {
+            "index": 3,
+            "value": "2850"
+          },
+          {
+            "index": 4,
+            "value": "349"
+          }
+        ],
+        "warnings": [
+          "undocumented_xcmiexti_values"
+        ],
+        "kind": "response"
+      },
+      {
+        "sequence": 9,
+        "timestamp": "2022-09-15_00:39:44.818101-0704",
+        "timestamp_iso": "2022-09-15T00:39:44.818101-07:04",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+XCMIEXTI: LTE SCELL 45,22,31,2850,349",
+        "raw_line": "2022-09-15_00:39:44.818101-0704 ofono[2]: at-trce: < \n+XCMIEXTI: LTE SCELL 45,22,31,2850,349\n",
+        "fields": {
+          "rat": "LTE",
+          "cell_type": "SCELL"
+        },
+        "tokens": [
+          "45",
+          "22",
+          "31",
+          "2850",
+          "349"
+        ],
+        "unmapped_values": [
+          {
+            "index": 0,
+            "value": "45"
+          },
+          {
+            "index": 1,
+            "value": "22"
+          },
+          {
+            "index": 2,
+            "value": "31"
+          },
+          {
+            "index": 3,
+            "value": "2850"
+          },
+          {
+            "index": 4,
+            "value": "349"
+          }
+        ],
+        "warnings": [
+          "undocumented_xcmiexti_values"
+        ],
+        "kind": "response"
+      }
+    ],
+    "QENG": [
+      {
+        "sequence": 2,
+        "timestamp": "2022-09-15_00:39:42.500000-0700",
+        "timestamp_iso": "2022-09-15T00:39:42.500000-07:00",
+        "pid": "2",
+        "direction": ">",
+        "payload": "AT+QENG=\"servingcell\"",
+        "raw_line": "2022-09-15_00:39:42.500000-0700 ofono[2]: at-trce: > \nAT+QENG=\"servingcell\"\n",
+        "fields": {},
+        "tokens": [],
+        "unmapped_values": [],
+        "warnings": [],
+        "kind": "request"
+      },
+      {
+        "sequence": 3,
+        "timestamp": "2022-09-15_00:39:42.600000-0700",
+        "timestamp_iso": "2022-09-15T00:39:42.600000-07:00",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+QENG: \"servingcell\",\"NOCONN\",\"LTE\",\"FDD\",228,01,1A2B3C4,123,1850,3,5,5,1A2B,-95,-12,-68,15,20,100,-8.5",
+        "raw_line": "2022-09-15_00:39:42.600000-0700 ofono[2]: at-trce: < \n+QENG: \"servingcell\",\"NOCONN\",\"LTE\",\"FDD\",228,01,1A2B3C4,123,1850,3,5,5,1A2B,-95,-12,-68,15,20,100,-8.5\n",
+        "fields": {
+          "cell_type": "servingcell",
+          "state": "NOCONN",
+          "rat": "LTE",
+          "is_tdd": "FDD",
+          "mcc": "228",
+          "mnc": "01",
+          "cellID": "1A2B3C4",
+          "pcid": 123,
+          "earfcn": 1850,
+          "freq_band_ind": 3,
+          "ul_bandwidth": 5,
+          "dl_bandwidth": 5,
+          "tac": "1A2B",
+          "rsrp": -95,
+          "rsrq": -12,
+          "rssi": -68,
+          "sinr": 15,
+          "srxlev": 20
+        },
+        "tokens": [
+          "servingcell",
+          "NOCONN",
+          "LTE",
+          "FDD",
+          "228",
+          "01",
+          "1A2B3C4",
+          "123",
+          "1850",
+          "3",
+          "5",
+          "5",
+          "1A2B",
+          "-95",
+          "-12",
+          "-68",
+          "15",
+          "20",
+          "100",
+          "-8.5"
+        ],
+        "unmapped_values": [
+          {
+            "index": 18,
+            "value": "100"
+          },
+          {
+            "index": 19,
+            "value": "-8.5"
+          }
+        ],
+        "warnings": [
+          "extra_servingcell_values"
+        ],
+        "kind": "response",
+        "request_sequence": 2
+      },
+      {
+        "sequence": 4,
+        "timestamp": "2022-09-15_00:39:42.610000-0700",
+        "timestamp_iso": "2022-09-15T00:39:42.610000-07:00",
+        "pid": "2",
+        "direction": "<",
+        "payload": "OK",
+        "raw_line": "2022-09-15_00:39:42.610000-0700 ofono[2]: at-trce: < \nOK\n",
+        "fields": {},
+        "tokens": [],
+        "unmapped_values": [],
+        "warnings": [],
+        "kind": "result",
+        "request_sequence": 2
+      },
+      {
+        "sequence": 5,
+        "timestamp": "2022-09-15_00:39:43.000000-0700",
+        "timestamp_iso": "2022-09-15T00:39:43-07:00",
+        "pid": "2",
+        "direction": ">",
+        "payload": "AT+QENG=\"neighbourcell\"",
+        "raw_line": "2022-09-15_00:39:43.000000-0700 ofono[2]: at-trce: > \nAT+QENG=\"neighbourcell\"\n",
+        "fields": {},
+        "tokens": [],
+        "unmapped_values": [],
+        "warnings": [],
+        "kind": "request"
+      },
+      {
+        "sequence": 6,
+        "timestamp": "2022-09-15_00:39:43.100000-0700",
+        "timestamp_iso": "2022-09-15T00:39:43.100000-07:00",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+QENG: \"neighbourcell intra\",\"LTE\",1850,11,1A2B,-98,-14,-72,-,-,-,-,-",
+        "raw_line": "2022-09-15_00:39:43.100000-0700 ofono[2]: at-trce: < \n+QENG: \"neighbourcell intra\",\"LTE\",1850,11,1A2B,-98,-14,-72,-,-,-,-,-\n",
+        "fields": {
+          "cell_type": "neighbourcell intra",
+          "rat": "LTE",
+          "earfcn": 1850,
+          "pcid": 11
+        },
+        "tokens": [
+          "neighbourcell intra",
+          "LTE",
+          "1850",
+          "11",
+          "1A2B",
+          "-98",
+          "-14",
+          "-72",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ],
+        "unmapped_values": [
+          {
+            "index": 4,
+            "value": "1A2B"
+          },
+          {
+            "index": 5,
+            "value": "-98"
+          },
+          {
+            "index": 6,
+            "value": "-14"
+          },
+          {
+            "index": 7,
+            "value": "-72"
+          },
+          {
+            "index": 8,
+            "value": "-"
+          },
+          {
+            "index": 9,
+            "value": "-"
+          },
+          {
+            "index": 10,
+            "value": "-"
+          },
+          {
+            "index": 11,
+            "value": "-"
+          },
+          {
+            "index": 12,
+            "value": "-"
+          }
+        ],
+        "warnings": [
+          "unverified_neighbourcell_layout"
+        ],
+        "kind": "response",
+        "request_sequence": 5
+      },
+      {
+        "sequence": 7,
+        "timestamp": "2022-09-15_00:39:43.110000-0700",
+        "timestamp_iso": "2022-09-15T00:39:43.110000-07:00",
+        "pid": "2",
+        "direction": "<",
+        "payload": "+QENG: \"neighbourcell inter\",\"LTE\",3050,22,3C4D,-105,-16,-80,-,-,-,-,-",
+        "raw_line": "2022-09-15_00:39:43.110000-0700 ofono[2]: at-trce: < \n+QENG: \"neighbourcell inter\",\"LTE\",3050,22,3C4D,-105,-16,-80,-,-,-,-,-\n",
+        "fields": {
+          "cell_type": "neighbourcell inter",
+          "rat": "LTE",
+          "earfcn": 3050,
+          "pcid": 22
+        },
+        "tokens": [
+          "neighbourcell inter",
+          "LTE",
+          "3050",
+          "22",
+          "3C4D",
+          "-105",
+          "-16",
+          "-80",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ],
+        "unmapped_values": [
+          {
+            "index": 4,
+            "value": "3C4D"
+          },
+          {
+            "index": 5,
+            "value": "-105"
+          },
+          {
+            "index": 6,
+            "value": "-16"
+          },
+          {
+            "index": 7,
+            "value": "-80"
+          },
+          {
+            "index": 8,
+            "value": "-"
+          },
+          {
+            "index": 9,
+            "value": "-"
+          },
+          {
+            "index": 10,
+            "value": "-"
+          },
+          {
+            "index": 11,
+            "value": "-"
+          },
+          {
+            "index": 12,
+            "value": "-"
+          }
+        ],
+        "warnings": [
+          "unverified_neighbourcell_layout"
+        ],
+        "kind": "response",
+        "request_sequence": 5
+      },
+      {
+        "sequence": 8,
+        "timestamp": "2022-09-15_00:39:43.120000-0700",
+        "timestamp_iso": "2022-09-15T00:39:43.120000-07:00",
+        "pid": "2",
+        "direction": "<",
+        "payload": "OK",
+        "raw_line": "2022-09-15_00:39:43.120000-0700 ofono[2]: at-trce: < \nOK\n",
+        "fields": {},
+        "tokens": [],
+        "unmapped_values": [],
+        "warnings": [],
+        "kind": "result",
+        "request_sequence": 5
+      }
+    ]
+  },
+  "unparsed": []
+}

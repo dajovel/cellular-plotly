@@ -1,0 +1,78 @@
+{
+  "id": "standorte-mobilfunkanlagen",
+  "collection": "ch.bakom.standorte-mobilfunkanlagen",
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          5.96,
+          45.82
+        ],
+        [
+          5.96,
+          47.81
+        ],
+        [
+          10.49,
+          47.81
+        ],
+        [
+          10.49,
+          45.82
+        ],
+        [
+          5.96,
+          45.82
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    5.96,
+    45.82,
+    10.49,
+    47.81
+  ],
+  "properties": {
+    "datetime": "2026-09-22T00:00:00Z",
+    "created": "2024-02-23T07:03:12.894481Z",
+    "updated": "2026-09-23T21:23:11.282488Z"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/items/standorte-mobilfunkanlagen"
+    },
+    {
+      "rel": "root",
+      "href": "https://data.geo.admin.ch/api/stac/v1/"
+    },
+    {
+      "rel": "parent",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "rel": "collection",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "rel": "alternate",
+      "title": "STAC Browser",
+      "type": "text/html",
+      "href": "https://data.geo.admin.ch/browser/index.html#/collections/ch.bakom.standorte-mobilfunkanlagen/items/standorte-mobilfunkanlagen"
+    }
+  ],
+  "assets": {
+    "standorte-mobilfunkanlagen_2056.json": {
+      "type": "application/geo+json",
+      "href": "https://data.geo.admin.ch/ch.bakom.standorte-mobilfunkanlagen/standorte-mobilfunkanlagen/standorte-mobilfunkanlagen_2056.json",
+      "created": "2024-03-11T11:02:43.681423Z",
+      "updated": "2026-09-23T21:23:11.282488Z",
+      "proj:epsg": 2056,
+      "file:checksum": "12208dbadc3d22ffcc373fd8b0726ad4200457c932ac0c0155714c617b769949d823"
+    }
+  }
+}

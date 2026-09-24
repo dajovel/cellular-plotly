@@ -1,0 +1,2471 @@
+# cellular-plotly-metadata: {"cadence_seconds": 3, "demo_route": {"description": "Fake route along the Zurich HB-Schlieren rail line (about 7.5 km in 5 min)", "synthetic": true, "waypoints": [[47.3779, 8.5403], [47.3853, 8.517], [47.3913, 8.4889], [47.399, 8.447]]}, "duration_seconds": 300, "generator": "cellular-plotly-dense-v1", "manual": "EC2x/EC9x/EG2x-G/EM05 V2.0 sections 6.1, 6.2, 6.3, 6.9, 6.17, 10.1, 10.14", "measurement_ticks": 101, "positions": "synthetic demo_route only; no GPS AT commands, no GPS claimed", "synthetic": true}
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-7,-58,23,20
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-10,-106,-82,4,20,7,16,6,44
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-113,-89,-2,20,5,10,6
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:00:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-7,-58,23,20
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-105,-81,5,20,7,16,6,44
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-113,-89,-2,20,5,10,6
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-7,-58,23,20
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-105,-81,5,20,7,16,6,44
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-7,-58,23,20
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-104,-80,5,20,7,16,6,44
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-7,-58,23,20
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-103,-79,6,20,7,16,6,44
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-6,-58,23,20
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-103,-79,6,20,7,16,6,44
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:00:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-6,-58,23,20
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-102,-78,7,20,7,16,6,44
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-82,-6,-58,23,20
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-102,-78,7,20,7,16,6,44
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-112,-88,-1,20,5,10,6
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
++CSQ: 28,99
+2026-09-24_10:00:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-83,-6,-59,22,20
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-101,-77,7,20,7,16,6,44
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-112,-88,-2,20,5,10,6
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:00:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-83,-6,-59,21,20
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-101,-77,7,20,7,16,6,44
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-112,-88,-2,20,5,10,6
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:00:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-84,-6,-60,21,20
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-100,-76,8,20,7,16,6,44
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-112,-88,-2,20,5,10,6
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:00:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-84,-6,-60,20,20
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-100,-76,8,20,7,16,6,44
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-1,20,5,10,6
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:00:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-85,-6,-61,19,20
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-100,-76,7,20,7,16,6,44
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-1,20,5,10,6
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:00:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-86,-6,-62,19,20
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-1,20,5,10,6
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:00:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-86,-6,-62,18,20
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-8,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:00:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-87,-6,-63,17,20
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:00:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-88,-6,-64,17,20
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:00:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-88,-6,-64,16,20
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:00:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-89,-6,-65,16,20
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,8,20,7,16,6,44
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:00:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-90,-6,-66,15,20
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,7,20,7,16,6,44
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-111,-87,-2,20,5,10,6
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:00:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-91,-6,-67,14,20
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,7,20,7,16,6,44
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-13,-111,-87,-2,20,5,10,6
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:01:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-91,-6,-67,14,20
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-99,-75,7,20,7,16,6,44
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-110,-86,-1,20,5,10,6
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:01:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-92,-7,-68,13,20
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-98,-74,8,20,7,16,6,44
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-110,-86,-1,20,5,10,6
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-92,-7,-68,13,20
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-98,-74,8,20,7,16,6,44
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-110,-86,-1,20,5,10,6
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-92,-7,-68,13,20
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-98,-74,8,20,7,16,6,44
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-109,-85,-1,20,5,10,6
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-7,-69,12,20
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-98,-74,8,20,7,16,6,44
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-109,-85,-1,20,5,10,6
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:01:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-7,-69,12,20
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-98,-74,8,20,7,16,6,44
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-108,-84,0,20,5,10,6
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,12,20
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-97,-73,9,20,7,16,6,44
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-108,-84,0,20,5,10,6
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-97,-73,9,20,7,16,6,44
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-107,-83,1,20,5,10,6
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-97,-73,9,20,7,16,6,44
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-12,-107,-83,1,20,5,10,6
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-96,-72,10,20,7,16,6,44
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-106,-82,2,20,5,10,6
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:01:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-96,-72,11,20,7,16,6,44
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-106,-82,3,20,5,10,6
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-95,-71,11,20,7,16,6,44
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-105,-81,3,20,5,10,6
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-94,-70,12,20,7,16,6,44
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-104,-80,4,20,5,10,6
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-94,-70,13,20,7,16,6,44
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-11,-104,-80,5,20,5,10,6
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B301,123,1850,3,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,-9,-93,-69,13,20,7,16,6,44
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-10,-103,-79,5,20,5,10,6
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B301",7
+2026-09-24_10:01:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-92,-8,-68,14,20
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-8,-93,-69,14,20,7,16,6,44
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-10,-103,-79,6,20,5,10,6
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-92,-8,-68,15,20
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-8,-93,-69,14,20,7,16,6,44
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-10,-102,-78,7,20,5,10,6
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:01:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-91,-8,-67,15,20
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-93,-69,14,20,7,16,6,44
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-10,-102,-78,7,20,5,10,6
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:01:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-90,-8,-66,16,20
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-94,-70,13,20,7,16,6,44
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-9,-101,-77,8,20,5,10,6
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:01:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-89,-8,-65,17,20
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-94,-70,13,20,7,16,6,44
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-9,-101,-77,8,20,5,10,6
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:02:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-89,-8,-65,17,20
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-94,-70,13,20,7,16,6,44
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-9,-100,-76,9,20,5,10,6
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-88,-8,-64,18,20
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-95,-71,13,20,7,16,6,44
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-9,-100,-76,9,20,5,10,6
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-87,-7,-63,19,20
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-96,-72,12,20,7,16,6,44
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-9,-99,-75,9,20,5,10,6
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:02:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-87,-7,-63,19,20
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-96,-72,12,20,7,16,6,44
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-99,-75,9,20,5,10,6
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:02:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-86,-7,-62,20,20
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-97,-73,11,20,7,16,6,44
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-99,-75,9,20,5,10,6
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:02:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-86,-7,-62,20,20
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-98,-74,10,20,7,16,6,44
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-85,-7,-61,21,20
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-98,-74,10,20,7,16,6,44
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-85,-7,-61,20,20
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-99,-75,9,20,7,16,6,44
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-85,-7,-61,20,20
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-100,-76,8,20,7,16,6,44
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-86,-7,-62,19,20
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-101,-77,7,20,7,16,6,44
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:02:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-87,-7,-63,19,20
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-101,-77,7,20,7,16,6,44
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:02:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-87,-7,-63,18,20
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-102,-78,6,20,7,16,6,44
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-98,-74,10,20,5,10,6
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:02:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-88,-6,-64,17,20
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-102,-78,6,20,7,16,6,44
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-89,-6,-65,17,20
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-103,-79,5,20,7,16,6,44
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-89,-6,-65,16,20
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-103,-79,5,20,7,16,6,44
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:02:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-90,-6,-66,15,20
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:02:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-91,-6,-67,15,20
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:02:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-91,-6,-67,14,20
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,10,20,5,10,6
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:02:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-92,-6,-68,13,20
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:02:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-93,-7,-69,13,20
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:03:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-94,-7,-70,12,20
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-94,-7,-70,12,20
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-10,-104,-80,4,20,7,16,6,44
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-95,-7,-71,11,20
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-104,-80,3,20,7,16,6,44
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
++CSQ: 21,99
+2026-09-24_10:03:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-95,-7,-71,11,20
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-104,-80,3,20,7,16,6,44
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-96,-72,10,20,5,10,6
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
++CSQ: 21,99
+2026-09-24_10:03:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-96,-7,-72,10,20
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-104,-80,3,20,7,16,6,44
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-96,-72,10,20,5,10,6
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++CSQ: 20,99
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 3",1850
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B302",7
+2026-09-24_10:03:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B302,11,1850,3,5,5,1A2B,-96,-7,-72,10,20
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,123,-9,-104,-80,3,20,7,16,6,44
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,-8,-96,-72,10,20,5,10,6
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
++CSQ: 20,99
+2026-09-24_10:03:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-96,-8,-72,10,20
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-104,-80,3,20,5,10,6
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
++CSQ: 20,99
+2026-09-24_10:03:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-95,-8,-71,11,20
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-104,-80,3,20,5,10,6
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
++CSQ: 21,99
+2026-09-24_10:03:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-95,-8,-71,11,20
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-104,-80,3,20,5,10,6
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
++CSQ: 21,99
+2026-09-24_10:03:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-94,-8,-70,12,20
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-105,-81,3,20,5,10,6
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-97,-73,9,20,5,10,6
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:03:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-94,-8,-70,12,20
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-105,-81,3,20,5,10,6
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-98,-74,8,20,5,10,6
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-9,-105,-81,3,20,5,10,6
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-98,-74,9,20,5,10,6
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-93,-8,-69,13,20
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-106,-82,2,20,5,10,6
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-8,-98,-74,9,20,5,10,6
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-92,-8,-68,14,20
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-106,-82,2,20,5,10,6
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-92,-8,-68,14,20
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-107,-83,2,20,5,10,6
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++CSQ: 22,99
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:03:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-91,-8,-67,15,20
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-108,-84,1,20,5,10,6
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
++CSQ: 23,99
+2026-09-24_10:03:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-90,-8,-66,16,20
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-108,-84,1,20,5,10,6
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:03:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-90,-8,-66,16,20
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-10,-109,-85,1,20,5,10,6
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:03:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-89,-8,-65,17,20
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-11,-110,-86,0,20,5,10,6
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,9,20,5,10,6
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:03:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-89,-8,-65,17,20
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-11,-111,-87,-1,20,5,10,6
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-9,-98,-74,10,20,5,10,6
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:04:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-88,-8,-64,18,20
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-11,-111,-87,-1,20,5,10,6
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-99,-75,9,20,5,10,6
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
++CSQ: 24,99
+2026-09-24_10:04:03.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-87,-8,-63,19,20
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-12,-112,-88,-1,20,5,10,6
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-99,-75,9,20,5,10,6
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:04:06.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-87,-8,-63,19,20
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-12,-113,-89,-2,20,5,10,6
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-99,-75,9,20,5,10,6
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
++CSQ: 25,99
+2026-09-24_10:04:09.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-86,-8,-62,20,20
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-12,-113,-89,-2,20,5,10,6
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-99,-75,9,20,5,10,6
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:12.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-86,-8,-62,20,20
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-12,-114,-90,-3,20,5,10,6
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-100,-76,9,20,5,10,6
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:04:15.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-86,-8,-62,20,20
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-12,-114,-90,-3,20,5,10,6
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-100,-76,9,20,5,10,6
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:18.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-85,-8,-61,21,20
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-114,-90,-3,20,5,10,6
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-101,-77,8,20,5,10,6
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:21.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-85,-8,-61,21,20
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-3,20,5,10,6
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-10,-101,-77,8,20,5,10,6
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:24.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-85,-8,-61,21,20
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-3,20,5,10,6
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-102,-78,7,20,5,10,6
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:27.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-8,-60,21,20
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-3,20,5,10,6
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-102,-78,7,20,5,10,6
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:04:30.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-7,-60,21,20
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-3,20,5,10,6
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-103,-79,6,20,5,10,6
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:33.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-7,-60,21,20
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-104,-80,5,20,5,10,6
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:36.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-7,-60,21,20
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-105,-81,4,20,5,10,6
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:39.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-7,-60,21,20
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-105,-81,4,20,5,10,6
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:42.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-84,-7,-60,21,20
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-106,-82,3,20,5,10,6
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++CSQ: 26,99
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:04:45.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-83,-7,-59,22,20
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-12,-107,-83,2,20,5,10,6
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:04:48.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-83,-7,-59,21,20
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-11,-107,-83,2,20,5,10,6
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:04:51.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-83,-7,-59,21,20
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-12,-108,-84,1,20,5,10,6
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:04:54.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-83,-7,-59,21,20
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-4,20,5,10,6
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-12,-109,-85,0,20,5,10,6
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:04:57.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B303,22,3050,7,5,5,1A2B,-83,-6,-59,21,20
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,123,-13,-115,-91,-5,20,5,10,6
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",1850,11,-12,-109,-85,0,20,5,10,6
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+CSQ
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++CSQ: 27,99
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+QNWINFO
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++QNWINFO: "FDD LTE","22801","LTE BAND 7",3050
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+CEREG?
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++CEREG: 2,1,"1A2B","1A2B303",7
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+COPS?
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++COPS: 0,2,"22801",7
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+CREG?
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++CREG: 0,1
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: > 
+AT+CGATT?
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
++CGATT: 1
+2026-09-24_10:05:00.000000+0000 ofono[2]: at-trce: < 
+OK

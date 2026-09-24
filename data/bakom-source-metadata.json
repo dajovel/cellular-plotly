@@ -1,0 +1,62 @@
+{
+  "layer": "ch.bakom.standorte-mobilfunkanlagen",
+  "collection_url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen",
+  "asset_url": "https://data.geo.admin.ch/ch.bakom.standorte-mobilfunkanlagen/standorte-mobilfunkanlagen/standorte-mobilfunkanlagen_2056.json",
+  "retrieved_at": "2026-09-24T07:31:39.719327+00:00",
+  "sha256": "8dbadc3d22ffcc373fd8b0726ad4200457c932ac0c0155714c617b769949d823",
+  "snapshot_datetime": "2026-09-22T00:00:00Z",
+  "feature_count": 22545,
+  "license": "proprietary",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "rel": "root",
+      "href": "https://data.geo.admin.ch/api/stac/v1/"
+    },
+    {
+      "rel": "parent",
+      "href": "https://data.geo.admin.ch/api/stac/v1/"
+    },
+    {
+      "rel": "items",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/items"
+    },
+    {
+      "rel": "assets",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/assets"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/sortables",
+      "href": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bakom.standorte-mobilfunkanlagen/sortables",
+      "type": "application/schema+json",
+      "title": "Sortable fields for the sortby parameter"
+    },
+    {
+      "rel": "alternate",
+      "title": "STAC Browser",
+      "type": "text/html",
+      "href": "https://data.geo.admin.ch/browser/index.html#/collections/ch.bakom.standorte-mobilfunkanlagen"
+    },
+    {
+      "href": "https://opendata.swiss/en/terms-of-use/#terms_by",
+      "rel": "license",
+      "title": "Terms of use"
+    },
+    {
+      "href": "https://www.geocat.ch/geonetwork/srv/eng/catalog.search#/metadata/6a972f46-ae47-4db9-b5a7-dcfd3598bd95",
+      "rel": "describedby",
+      "title": "Metadata"
+    },
+    {
+      "href": "https://www.bakom.admin.ch/bakom/en/homepage/frequencies-and-antennas/location-of-radio-transmitters.html",
+      "rel": "about",
+      "title": "Further information"
+    }
+  ],
+  "scope": "Full official national asset; not a sample or a map query limit",
+  "source_crs": "EPSG:2056",
+  "excluded_records": 0
+}

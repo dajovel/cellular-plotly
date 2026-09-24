@@ -1,0 +1,50 @@
+{
+  "generated": "2026-09-24T22:31:40+00:00",
+  "refresh_interval_months": 6,
+  "sources": {
+    "opencellid": {
+      "name": "OpenCelliD country exports",
+      "url_pattern": "https://opencellid.org/ocid/downloads?token=<TOKEN>&type=mcc&file={mcc}.csv.gz",
+      "docs": "https://docs.opencellid.org/docs/downloads/database-format",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Cell data \u00a9 OpenCelliD contributors (opencellid.org), CC BY-SA 4.0",
+      "note": "Crowd-sourced; cells observed in the last 18 months; not a complete inventory.",
+      "files": {
+        "228": {
+          "file": "228.csv.gz",
+          "downloaded": "2026-09-24T22:06:44+00:00",
+          "bytes": 966100,
+          "sha256": "9750fe0b9d5e6d70aa28dfcf69669e5f4251446f68cfc274ed00597479bf0a68",
+          "rows": 48608,
+          "skipped_rows": 0
+        },
+        "262": {
+          "file": "262.csv.gz",
+          "downloaded": "2026-09-24T22:06:49+00:00",
+          "bytes": 5958161,
+          "sha256": "dd034beac3a56f7edafcd90b8533a9f4fab6a63188a1047675d6e7c449c4fc8c",
+          "rows": 261394,
+          "skipped_rows": 0
+        }
+      }
+    },
+    "bakom": {
+      "name": "OFCOM/BAKOM ch.bakom.standorte-mobilfunkanlagen",
+      "file": "data/bakom-source-2056.geojson",
+      "snapshot": "2026-09-22T00:00:00Z",
+      "retrieved": "2026-09-24T07:31:39.719327+00:00",
+      "sha256": "8dbadc3d22ffcc373fd8b0726ad4200457c932ac0c0155714c617b769949d823",
+      "refresh": ".venv/bin/python -m src.fetch_towers --refresh"
+    }
+  },
+  "db": {
+    "file": "cells.sqlite",
+    "rows": 310002,
+    "by_radio": {
+      "GSM": 31140,
+      "UMTS": 30836,
+      "LTE": 245100,
+      "NR": 2926
+    }
+  }
+}

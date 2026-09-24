@@ -1,0 +1,30 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+.DS_Store
+*.log
+!samples/*.ofono.log
+
+# Map tile caches (Google Map Tiles must never be redistributed)
+cache/
+
+# Generated exports / screenshots / Google usage counter
+artifacts/
+google_tiles_usage.json
+google_tiles_usage.json.tmp
+
+# Rebuildable / personal data
+data/opencellid/cells.sqlite
+data/opencellid/*.part
+data/opencellid/*.tmp
+data/learned_cells.json
+data/learned_cells.json.tmp

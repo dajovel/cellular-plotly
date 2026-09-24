@@ -1,0 +1,20 @@
+2022-09-15_00:39:40.818101-0701 ofono[2]: at-trce: < 
++XCMIEXTI: LTE SCELL 47,22,31,2850,349
+2022-09-15_00:39:41.818101-0702 ofono[2]: at-trce: < 
++XCMIEXTI: LTE SCELL 48,23,31,2850,349
+2022-09-15_00:39:42.500000-0700 ofono[2]: at-trce: > 
+AT+QENG="servingcell"
+2022-09-15_00:39:42.600000-0700 ofono[2]: at-trce: < 
++QENG: "servingcell","NOCONN","LTE","FDD",228,01,1A2B3C4,123,1850,3,5,5,1A2B,-95,-12,-68,15,20,100,-8.5
+2022-09-15_00:39:42.610000-0700 ofono[2]: at-trce: < 
+OK
+2022-09-15_00:39:43.000000-0700 ofono[2]: at-trce: > 
+AT+QENG="neighbourcell"
+2022-09-15_00:39:43.100000-0700 ofono[2]: at-trce: < 
++QENG: "neighbourcell intra","LTE",1850,11,1A2B,-98,-14,-72,-,-,-,-,-
+2022-09-15_00:39:43.110000-0700 ofono[2]: at-trce: < 
++QENG: "neighbourcell inter","LTE",3050,22,3C4D,-105,-16,-80,-,-,-,-,-
+2022-09-15_00:39:43.120000-0700 ofono[2]: at-trce: < 
+OK
+2022-09-15_00:39:44.818101-0704 ofono[2]: at-trce: < 
++XCMIEXTI: LTE SCELL 45,22,31,2850,349

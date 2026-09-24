@@ -1,0 +1,310 @@
+{
+  "id": "ch.bakom.standorte-mobilfunkanlagen",
+  "name": "Mobilfunkanlagen",
+  "fields": [
+    {
+      "name": "typ_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.typ_fr",
+      "values": [
+        "Indoor ≤ 6 Werp",
+        "Outdoor > 6 Werp",
+        "Outdoor ≤ 6 Werp",
+        "Tunnel"
+      ]
+    },
+    {
+      "name": "typ_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.typ_de",
+      "values": [
+        "Indoor ≤ 6 Werp",
+        "Outdoor > 6 Werp",
+        "Outdoor ≤ 6 Werp",
+        "Tunnel"
+      ]
+    },
+    {
+      "name": "adaptiv_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.adaptiv_en",
+      "values": [
+        "",
+        "Partially adaptive operation"
+      ]
+    },
+    {
+      "name": "power_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.power_fr",
+      "values": [
+        "Classe de puissance : faible (jusqu'à 500 W)",
+        "Classe de puissance : forte (plus de 5000 W)",
+        "Classe de puissance : moyenne (jusqu'à 5'000 W)",
+        "Classe de puissance : très faible (jusqu'à 6 W)"
+      ]
+    },
+    {
+      "name": "koord",
+      "type": "VARCHAR",
+      "alias": "Koordinaten",
+      "values": [
+        "2549035,1147416",
+        "2567044,1258140",
+        "2666182,1211447",
+        "2677581,1269428",
+        "2689184,1284715"
+      ]
+    },
+    {
+      "name": "adaptiv_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.adaptiv_fr",
+      "values": [
+        "",
+        "Exploitation partiellement adaptative"
+      ]
+    },
+    {
+      "name": "bewilligung_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.bewilligung_it",
+      "values": [
+        "Scheda dei dati sul sito 2008-07-10",
+        "Scheda dei dati sul sito 2019-04-09",
+        "Scheda dei dati sul sito 2019-07-09",
+        "Scheda dei dati sul sito 2019-09-26",
+        "Scheda dei dati sul sito 2021-06-24"
+      ]
+    },
+    {
+      "name": "typ_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.typ_en",
+      "values": [
+        "Indoor ≤ 6 Werp",
+        "Outdoor > 6 Werp",
+        "Outdoor ≤ 6 Werp",
+        "Tunnel"
+      ]
+    },
+    {
+      "name": "techno_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.techno_it",
+      "values": [
+        "Technologie 2G",
+        "Technologie 3G,4G",
+        "Technologie 3G,4G,5G",
+        "Technologie 4G",
+        "Technologie 4G,5G"
+      ]
+    },
+    {
+      "name": "bewilligung_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.bewilligung_en",
+      "values": [
+        "Site data sheet 2008-07-10",
+        "Site data sheet 2019-04-09",
+        "Site data sheet 2019-07-09",
+        "Site data sheet 2019-09-26",
+        "Site data sheet 2021-06-24"
+      ]
+    },
+    {
+      "name": "techno_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.techno_en",
+      "values": [
+        "Technology 2G",
+        "Technology 3G,4G",
+        "Technology 3G,4G,5G",
+        "Technology 4G",
+        "Technology 4G,5G"
+      ]
+    },
+    {
+      "name": "agw_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.agw_de",
+      "values": [
+        "",
+        "Anlagegrenzwert - V/m",
+        "Anlagegrenzwert 4.0 V/m",
+        "Anlagegrenzwert 5.0 V/m",
+        "Anlagegrenzwert 6.0 V/m"
+      ]
+    },
+    {
+      "name": "adaptiv_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.adaptiv_it",
+      "values": [
+        "",
+        "Funzionamento parzialmente adattativo"
+      ]
+    },
+    {
+      "name": "agw_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.agw_en",
+      "values": [
+        "",
+        "Installation limit value - V/m",
+        "Installation limit value 4.0 V/m",
+        "Installation limit value 5.0 V/m",
+        "Installation limit value 6.0 V/m"
+      ]
+    },
+    {
+      "name": "adaptiv_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.adaptiv_de",
+      "values": [
+        "",
+        "Teilweise adaptiver Betrieb"
+      ]
+    },
+    {
+      "name": "agw_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.agw_fr",
+      "values": [
+        "",
+        "Valeur limite de l’installation - V/m",
+        "Valeur limite de l’installation 4.0 V/m",
+        "Valeur limite de l’installation 5.0 V/m",
+        "Valeur limite de l’installation 6.0 V/m"
+      ]
+    },
+    {
+      "name": "bewilligung_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.bewilligung_fr",
+      "values": [
+        "Fiche de données 2008-07-10",
+        "Fiche de données 2019-04-09",
+        "Fiche de données 2019-07-09",
+        "Fiche de données 2019-09-26",
+        "Fiche de données 2021-06-24"
+      ]
+    },
+    {
+      "name": "agw_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.agw_it",
+      "values": [
+        "",
+        "Valore limite dell’impianto - V/m",
+        "Valore limite dell’impianto 4.0 V/m",
+        "Valore limite dell’impianto 5.0 V/m",
+        "Valore limite dell’impianto 6.0 V/m"
+      ]
+    },
+    {
+      "name": "techno_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.techno_de",
+      "values": [
+        "Technologie 2G",
+        "Technologie 3G,4G",
+        "Technologie 3G,4G,5G",
+        "Technologie 4G",
+        "Technologie 4G,5G"
+      ]
+    },
+    {
+      "name": "power_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.power_de",
+      "values": [
+        "Leistungsklasse : gross (über 5'000 W)",
+        "Leistungsklasse : klein (bis 500 W)",
+        "Leistungsklasse : mittel (bis 5'000 W)",
+        "Leistungsklasse : sehr klein (bis 6 W)"
+      ]
+    },
+    {
+      "name": "power_en",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.power_en",
+      "values": [
+        "Power class : high (over 5'000 W)",
+        "Power class : low (up to 500 W)",
+        "Power class : medium (up to 5'000 W)",
+        "Power class : very low (up to 6 W)"
+      ]
+    },
+    {
+      "name": "id",
+      "type": "INTEGER",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.id",
+      "values": [
+        14945360,
+        14945361,
+        14945362,
+        14945363,
+        14945364
+      ]
+    },
+    {
+      "name": "station",
+      "type": "VARCHAR",
+      "alias": "Station",
+      "values": [
+        "SBB EGL-ZWD-02602",
+        "Salt JU_8120A",
+        "Salt VD_4586B",
+        "Swisscom LUBZ",
+        "Swisscom SHFE"
+      ]
+    },
+    {
+      "name": "bewilligung_de",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.bewilligung_de",
+      "values": [
+        "Standortdatenblatt 2008-07-10",
+        "Standortdatenblatt 2019-04-09",
+        "Standortdatenblatt 2019-07-09",
+        "Standortdatenblatt 2019-09-26",
+        "Standortdatenblatt 2021-06-24"
+      ]
+    },
+    {
+      "name": "power_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.power_it",
+      "values": [
+        "Classe di potenza : alta (oltre 5'000 W)",
+        "Classe di potenza : bassa (fino a 500 W)",
+        "Classe di potenza : media (fino a 5'000 W)",
+        "Classe di potenza : molto bassa (fino a 6 W)"
+      ]
+    },
+    {
+      "name": "techno_fr",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.techno_fr",
+      "values": [
+        "Technologie 2G",
+        "Technologie 3G,4G",
+        "Technologie 3G,4G,5G",
+        "Technologie 4G",
+        "Technologie 4G,5G"
+      ]
+    },
+    {
+      "name": "typ_it",
+      "type": "VARCHAR",
+      "alias": "ch.bakom.standorte-mobilfunkanlagen.typ_it",
+      "values": [
+        "Indoor ≤ 6 Werp",
+        "Outdoor > 6 Werp",
+        "Outdoor ≤ 6 Werp",
+        "Tunnel"
+      ]
+    }
+  ]
+}
