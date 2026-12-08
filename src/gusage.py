@@ -79,7 +79,7 @@ def _warn(data):
     message = f"Google Map Tiles usage passed {WARN:,}: {data['calls']:,} / {CAP:,} calls in {data['month']}"
     log.warning(message)
     if sys.platform == "darwin" and not os.environ.get("GTILES_NO_NOTIFY"):
-        try:  # best-effort macOS notification so David hears about it even without the console open
+        try:  # best-effort macOS notification so the user hears about it even without the console open
             subprocess.Popen(["osascript", "-e", f'display notification "{message}" with title "CELLDBG · Google tiles"'],
                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         except OSError:
