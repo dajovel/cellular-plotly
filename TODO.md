@@ -60,7 +60,7 @@ in real time and have the map, inspector and signal charts follow the live cell.
     use a dedicated AT port or ofono's own trace instead.
   - **ofono D-Bus** (`org.ofono.NetworkMonitor.GetServingCellInformation`, NetworkRegistration signals), with
     no raw AT parsing.
-  - **MQTT from field nodes.** David runs an MQTT server, and the devices sit behind a WireGuard VPN. Define a small
+  - **MQTT from field nodes.** The devices may publish to an MQTT broker, reachable over a private VPN. Define a small
     topic scheme (e.g. `cell/<node-id>/at` for raw lines, `cell/<node-id>/gps` for fixes) and a JSON payload
     carrying the node id, timestamps with offset, and the raw line. Subscribe with paho-mqtt in a background thread.
     Support several nodes (node selector in the UI).
